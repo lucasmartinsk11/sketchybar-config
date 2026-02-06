@@ -293,6 +293,10 @@ sketchybar --add item music.name left \
                            label="Not Playing" \
                            label.color=0xffffffff \
                            label.font="JetBrainsMono Nerd Font:Bold:13.0" \
+                           scroll_texts=on \
+                           label.max_chars=20 \
+                           label.width=150 \
+                           label.scroll_duration=200 \
                            icon.color=0xff${SPRING_VIOLET:2} \
                            update_freq=3 \
                            script="$PLUGIN_DIR/music.sh" \

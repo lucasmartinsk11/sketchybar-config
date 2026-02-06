@@ -51,11 +51,11 @@ update() {
   ARTIST=""
 
   if echo "$STATE" | grep -qi "playing"; then
-    TRACK=$(osascript -e 'tell application "Music" to get name of current track' 2>/dev/null | cut -c1-15)
-    ARTIST=$(osascript -e 'tell application "Music" to get artist of current track' 2>/dev/null | cut -c1-10)
+    TRACK=$(osascript -e 'tell application "Music" to get name of current track' 2>/dev/null )
+    ARTIST=$(osascript -e 'tell application "Music" to get artist of current track' 2>/dev/null )
   elif echo "$STATE" | grep -qi "paused"; then
-    TRACK=$(osascript -e 'tell application "Music" to get name of current track' 2>/dev/null | cut -c1-15)
-    ARTIST=$(osascript -e 'tell application "Music" to get artist of current track' 2>/dev/null | cut -c1-10)
+    TRACK=$(osascript -e 'tell application "Music" to get name of current track' 2>/dev/null )
+    ARTIST=$(osascript -e 'tell application "Music" to get artist of current track' 2>/dev/null )
   fi
 
   args=()
