@@ -34,7 +34,7 @@ FG_DIM="0x727169"         # Dimmed text
 ##############################
 
 sketchybar --bar position=top \
-                height=40 \
+                height=25 \
                 color=0x00000000 \
                 shadow=off \
                 sticky=on \
